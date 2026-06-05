@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.tsbuildinfo
+coverage/
+/.claude
+/docs
+CLAUDE.md
